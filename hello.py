@@ -1,2 +1,2 @@
 print("My first Repo")
-print("Add new feature")
+print("new feature")
